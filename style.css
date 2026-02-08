@@ -1,0 +1,124 @@
+/* ------------------ GENERAL ------------------ */
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* ------------------ MENU ------------------ */
+#menu {
+  text-align: center;
+}
+
+#title {
+  color: #22d3ee;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+#startBtn {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #22d3ee;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+#startBtn:active {
+  background-color: #1fb8c8;
+}
+
+/* ------------------ SCORE ------------------ */
+#score {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  z-index: 100;
+}
+
+/* ------------------ TAP TO START ------------------ */
+#tapMessage {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  z-index: 100;
+}
+
+/* ------------------ PLAYER ------------------ */
+#player {
+  width: 50px;
+  height: 50px;
+  background-color: #22d3ee;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+  z-index: 10;
+}
+
+/* ------------------ ENEMY ------------------ */
+.enemy {
+  width: 40px;
+  height: 40px;
+  background-color: #ef4444;
+  position: absolute;
+  top: 0;
+  border-radius: 6px;
+  z-index: 5;
+}
+
+/* ------------------ GAME OVER ------------------ */
+#gameOverScreen {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(0,0,0,0.8);
+  color: white;
+  padding: 30px 50px;
+  text-align: center;
+  border-radius: 12px;
+  z-index: 200;
+  display: none; /* hidden until game over */
+}
+
+#gameOverScreen h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+#gameOverScreen p {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#restartBtn {
+  padding: 12px 30px;
+  font-size: 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #22d3ee;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+#restartBtn:active {
+  background-color: #1fb8c8;
+}
